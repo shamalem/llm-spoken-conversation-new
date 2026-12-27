@@ -1,0 +1,51 @@
+{
+  "run_id": "bdb916938dbac41aed4fcdc5298c3ffb566495a415823db0ba10100f83692d57",
+  "identity": {
+    "condition": "C2-P1",
+    "models": {
+      "ParticipantA": {
+        "name": "allenai/Olmo-3-1025-7B",
+        "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+      },
+      "ParticipantB": {
+        "name": "allenai/Olmo-3-1025-7B",
+        "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+      }
+    },
+    "precision": "nf4",
+    "thinking": "off",
+    "sampling_defaults": {
+      "top_k": 0,
+      "min_p": 0.0,
+      "do_sample": true
+    },
+    "seed": 20261115,
+    "decoding": {
+      "max_new_tokens": 512,
+      "min_new_tokens": 2,
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "stop_at_sentence": false,
+      "max_turns": 40,
+      "adapter": "plain-transcript-line-v2"
+    },
+    "source_sha256": "323c3ea5a1e0245f07b38657340973b64280f8e1a0fd319caf0dc844c4c474d0",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "5.12.1",
+      "accelerate": "1.14.0",
+      "bitsandbytes": "0.46.1",
+      "huggingface-hub": "1.33.0"
+    },
+    "devices": {
+      "single": "cuda:0",
+      "a": null,
+      "b": null
+    },
+    "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+  },
+  "git_commit": null,
+  "created_utc": "2026-12-24T18:44:40.166592+00:00"
+}

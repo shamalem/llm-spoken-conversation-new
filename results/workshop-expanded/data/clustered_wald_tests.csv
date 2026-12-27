@@ -1,0 +1,37 @@
+specification,term,chi2,df,p_value,batch
+plain,Intercept,1384.047993164676,1,6.14961893438446e-303,gemma
+plain,"C(architecture, Sum)",179.57419588316446,3,1.089982256071499e-38,gemma
+plain,"C(prompt, Sum)",215.3712950704757,2,1.7089033269095244e-47,gemma
+plain,"C(architecture, Sum):C(prompt, Sum)",30.447870051453123,6,3.230414526641129e-05,gemma
+length_controlled,Intercept,14.45065385825276,1,0.0001438798983621,gemma
+length_controlled,"C(architecture, Sum)",60.07574316889561,3,5.663233383813223e-13,gemma
+length_controlled,"C(prompt, Sum)",234.82545454528736,2,1.019296282477402e-51,gemma
+length_controlled,"C(architecture, Sum):C(prompt, Sum)",30.04152419464684,6,3.860033155821953e-05,gemma
+length_controlled,log_units,0.5684574796061501,1,0.450872524743193,gemma
+plain,Intercept,999.6955968710128,1,2.091376261439241e-219,olmo-qwen
+plain,"C(architecture, Sum)",261.2793921601236,3,2.3770934769574327e-56,olmo-qwen
+plain,"C(prompt, Sum)",190.0146687744979,2,5.480736657633726e-42,olmo-qwen
+plain,"C(architecture, Sum):C(prompt, Sum)",33.54032240436553,6,8.251585588291653e-06,olmo-qwen
+length_controlled,Intercept,15.42414766298021,1,8.588378724194864e-05,olmo-qwen
+length_controlled,"C(architecture, Sum)",195.66783307119505,3,3.640595809674946e-42,olmo-qwen
+length_controlled,"C(prompt, Sum)",161.62416831000226,2,8.012310671170386e-36,olmo-qwen
+length_controlled,"C(architecture, Sum):C(prompt, Sum)",33.92277505109186,6,6.962366245712578e-06,olmo-qwen
+length_controlled,log_units,0.2686776461371201,1,0.604220200801324,olmo-qwen
+plain,Intercept,1075.883341475876,1,5.761765159610271e-236,qwen-gemma
+plain,"C(architecture, Sum)",547.8088140786944,3,2.0743051636916824e-118,qwen-gemma
+plain,"C(prompt, Sum)",87.36077405306108,2,1.0711466823057204e-19,qwen-gemma
+plain,"C(architecture, Sum):C(prompt, Sum)",60.70042502865835,6,3.2431184982350793e-11,qwen-gemma
+length_controlled,Intercept,45.30287577759471,1,1.688010878918468e-11,qwen-gemma
+length_controlled,"C(architecture, Sum)",573.3668284055765,3,5.982558806960237e-124,qwen-gemma
+length_controlled,"C(prompt, Sum)",97.4995791403104,2,6.733415210994516e-22,qwen-gemma
+length_controlled,"C(architecture, Sum):C(prompt, Sum)",22.588900391262914,6,0.0009465304093624,qwen-gemma
+length_controlled,log_units,5.051436761199318,1,0.0246055271311812,qwen-gemma
+plain,Intercept,459.70857272212567,1,5.5630238016790716e-102,vicuna-mistral
+plain,"C(architecture, Sum)",154.52170978977645,3,2.7877617241115057e-33,vicuna-mistral
+plain,"C(prompt, Sum)",29.80688925224456,2,3.369118120597432e-07,vicuna-mistral
+plain,"C(architecture, Sum):C(prompt, Sum)",18.88174993731567,6,0.0043680705935377,vicuna-mistral
+length_controlled,Intercept,50.94402536836969,1,9.503785414509262e-13,vicuna-mistral
+length_controlled,"C(architecture, Sum)",104.42109522700012,3,1.7405334195417616e-22,vicuna-mistral
+length_controlled,"C(prompt, Sum)",26.335791953163803,2,1.910976907852937e-06,vicuna-mistral
+length_controlled,"C(architecture, Sum):C(prompt, Sum)",20.332689305253805,6,0.0024158716347503,vicuna-mistral
+length_controlled,log_units,1.4302565091172157,1,0.2317225806277924,vicuna-mistral

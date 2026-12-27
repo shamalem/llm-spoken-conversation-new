@@ -1,0 +1,11 @@
+variant,target_id,turns,words,ending,steps,fewer_than_five,minority_turns,signals,resumed,lexical_standalone,questions,repeats,cap_hits,speech_retries,unspoken_actions,contradiction_rejections,attempts
+A,3325,3,60,agent_hangup,4,1,1,0,0,0,0,0,0,0,0,0,5
+A,3003,24,1201,agent_hangup,43,0,10,0,0,0,10,0,10,6,1,4,48
+A,3595,23,910,agent_hangup,36,0,11,0,0,0,10,0,4,3,0,2,38
+A,4333,40,2309,agent_hangup,78,0,18,0,0,0,16,0,27,5,0,5,71
+A,3657,34,1114,agent_hangup,43,0,16,0,0,0,16,0,6,3,0,2,46
+B,3325,31,794,agent_hangup,57,0,15,3,1,0,14,1,7,10,4,11,65
+B,3003,33,1136,agent_hangup,50,0,16,4,3,0,12,0,7,10,3,9,61
+B,3595,43,1756,agent_hangup,61,0,20,9,7,0,14,0,16,7,3,7,74
+B,4333,34,1376,agent_hangup,51,0,16,1,1,0,14,1,11,6,2,7,52
+B,3657,39,1451,idle_limit,63,0,19,4,2,0,15,0,12,8,1,8,65

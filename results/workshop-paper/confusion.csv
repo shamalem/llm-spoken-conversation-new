@@ -1,0 +1,10 @@
+human_label,Abandoned/Other,Agreement,Answer,Backchannel,Directive,Opinion,Statement,WhQuestion/OpenQuestion,YesNoQuestion
+Abandoned/Other,4,0,0,0,0,0,3,0,0
+Agreement,0,7,0,1,0,1,0,0,0
+Answer,0,0,0,0,0,0,5,0,0
+Backchannel,0,0,0,1,0,0,0,0,0
+Directive,0,0,0,0,1,0,1,0,0
+Opinion,0,0,0,0,0,30,7,0,0
+Statement,0,0,0,0,0,1,14,0,0
+WhQuestion/OpenQuestion,0,0,0,0,0,0,0,18,4
+YesNoQuestion,0,0,0,0,0,0,0,0,0

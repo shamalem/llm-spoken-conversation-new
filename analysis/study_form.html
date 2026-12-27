@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading telephone conversations</title>
+<style>
+body{max-width:1100px;margin:5vh auto;padding:0 4vw;background:#f7f9fb;color:#142940;font:17px/1.55 system-ui}
+h1{font-size:1.65rem;line-height:1.2} small{color:#17655b;font-weight:650}
+article{flex:1;background:white;padding:1.15em;border:1px solid #dbe4ee;border-radius:10px}
+section{display:flex;gap:18px} b{color:#11685e}p{max-width:68ch}
+button,a{display:inline-block;background:#125c57;color:white;font:inherit;padding:.65em 1em;border:none;border-radius:6px;cursor:pointer}
+button:disabled{opacity:.45}label{display:block;padding:.7em 0;font-weight:600}input{accent-color:#125c57}
+@media(max-width:680px){section{display:block}article{margin-bottom:14px}}
+</style>
+<main>
+<small>READING STUDY · FORM FORM_CODE</small>
+<h1>Which conversation came from a real call?</h1>
+<p>You’ll see 16 pairs of six-turn excerpts. In each pair, one is from a recorded conversation between two people and the other was written by a language model. Capitalization and punctuation have been simplified. Choose the human conversation, even if you’re unsure.</p>
+<p>Participation is voluntary. You can stop at any point by closing the page. This offline form does not send data or ask for your name. At the end, you can save your choices in a file for the researcher. Closing or reloading before saving discards your answers.</p>
+<button onclick="show()">Begin</button></main>
+<script>
+const trials=TRIAL_ARRAY, answers=[], main=document.querySelector('main');
+function show(){
+ const i=answers.length;
+ if(i===trials.length){
+ const csv='form,item,choice\n'+answers.map((v,k)=>'FORM_CODE,'+(k+1)+','+v).join('\n');
+ main.innerHTML='<h1>Thank you</h1><p>All 16 choices are ready. Save the file to keep your answers.</p><a download="responses-FORM_CODE.csv">Save answers</a>';
+ main.querySelector('a').href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));return;
+ }
+ main.innerHTML='<small>PAIR '+(i+1)+' OF 16</small><h1>Which excerpt came from a real call?</h1><section></section><p><button disabled>Confirm choice</button></p>';
+ const next=main.querySelector('button');
+ trials[i].forEach((lines,k)=>{
+ const card=document.createElement('article');
+ card.innerHTML='<strong>Excerpt '+(k+1)+'</strong>'+lines.map((text,t)=>'<p><b>'+('AB'[t%2])+'</b> &nbsp;'+text+'</p>').join('')+
+ '<label><input type="radio" name="pick" value="'+'LR'[k]+'"> Excerpt '+(k+1)+' is human</label>';
+ main.querySelector('section').appendChild(card);
+ card.querySelector('input').onchange=()=>next.disabled=false;
+ });
+ next.onclick=()=>{answers.push(main.querySelector('input:checked').value);show();window.scrollTo(0,0)};
+}
+</script></html>

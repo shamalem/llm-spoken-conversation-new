@@ -25,7 +25,9 @@ from generation.cleaning import has_meta_artifact, next_speaker_marker
 from generation.response import spoken_response
 
 
-def load_model(name: str, device: str | None = None, *, revision="main", precision="nf4"):
+def load_model(
+    name: str, device: str | None = None, *, revision="main", precision="nf4", plain=False
+):
     """Load the selected model and its native tokenizer/processor onto the GPU.
 
     ``device=None`` uses ``device_map="auto"`` (the whole model on a single GPU, or split
@@ -50,7 +52,11 @@ def load_model(name: str, device: str | None = None, *, revision="main", precisi
     else:
         loader = AutoModelForCausalLM
         tok = AutoTokenizer.from_pretrained(name, revision=revision)
-    if not getattr(tok, "chat_template", None) and not name.startswith("lmsys/vicuna-"):
+    if (
+        not plain
+        and not getattr(tok, "chat_template", None)
+        and not name.startswith("lmsys/vicuna-")
+    ):
         raise ValueError(
             f"No native chat template for {name}; plain base models need a separate experiment."
         )
@@ -93,6 +99,13 @@ class _NewTextCriteria(StoppingCriteria):
 
     def new_text(self, input_ids) -> str:
         return self.tok.decode(input_ids[0][self.prompt_len :], skip_special_tokens=True)
+
+
+class TranscriptStop(_NewTextCriteria):
+    def __call__(self, input_ids, scores, **kwargs):
+        from generation.base_c2 import boundary
+
+        return boundary(self.new_text(input_ids)) is not None
 
 
 class SentenceEndStoppingCriteria(_NewTextCriteria):
@@ -150,6 +163,7 @@ def chat(
     repetition_penalty=1.0,
     no_repeat_ngram_size=0,
     stop_labels=None,
+    plain=False,
 ) -> tuple[str, dict]:
     """Generate a reply to ``messages`` (a list of {role, content}). Returns (text, info).
 
@@ -162,7 +176,9 @@ def chat(
     template_kwargs = {}
     if getattr(model, "_conversation_family", "") in ("qwen3_5", "gemma4"):
         template_kwargs["enable_thinking"] = False
-    if getattr(tok, "chat_template", None):
+    if plain:
+        encoded = tok(messages, return_tensors="pt")
+    elif getattr(tok, "chat_template", None):
         encoded = tok.apply_chat_template(
             messages,
             # Processors (Qwen3.5/Gemma4) default to tokenize=False and return a string.
@@ -214,6 +230,8 @@ def chat(
         if top_p is not None:
             gen_kwargs["top_p"] = top_p
     criteria = []
+    if plain:
+        criteria.append(TranscriptStop(tok, input_len))
     if stop_at_sentence:
         criteria.append(SentenceEndStoppingCriteria(tok, input_len, min_new_tokens=min_new_tokens))
     if stop_labels:
