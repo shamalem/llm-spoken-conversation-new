@@ -68,6 +68,7 @@ def generate_turn(
         raw, info = chat_fn(temp)
         counters["hit_token_cap"] = counters.get("hit_token_cap", 0) + int(info["hit_token_cap"])
         turn, ran_past = clean_single_turn(raw, labels)
+        ran_past = ran_past or info.get("extra_speaker", False)
         counters["multi_turn_emissions"] = counters.get("multi_turn_emissions", 0) + int(ran_past)
         return strip_meta_artifacts(turn)
 

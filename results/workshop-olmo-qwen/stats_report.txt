@@ -1,0 +1,86 @@
+========================================================================
+STATISTICS REPORT
+generated convs: 600   Switchboard convs: 50   prompt levels: ['P0', 'P1', 'P2']
+========================================================================
+
+[1] WORDS / TURN  -  DV ~ Corpus*Section + (1|ConvID)
+  C1-P0 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=    4.71  p=0.00755
+    C(section)[T.Later]              beta=   -0.99  p=0.0442
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=   -6.60  p=4.19e-25
+  C2-P0 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=   77.16  p=6.92e-18
+    C(section)[T.Later]              beta=   -0.99  p=0.487
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=   68.29  p=1.09e-136
+  C3-P0 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=   57.92  p=1.86e-19
+    C(section)[T.Later]              beta=   -0.99  p=0.259
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=   -5.53  p=0.00135
+  C4-P0 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=   77.90  p=7.94e-122
+    C(section)[T.Later]              beta=   -0.99  p=0.222
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=  -10.98  p=1.83e-11
+  C1-P1 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=    5.82  p=9.02e-09
+    C(section)[T.Later]              beta=   -0.99  p=0.0207
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=   -6.65  p=2.88e-18
+  C2-P1 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=   12.65  p=3.31e-20
+    C(section)[T.Later]              beta=   -0.99  p=0.0357
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=   -6.77  p=9.73e-14
+  C3-P1 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=   41.37  p=6.22e-110
+    C(section)[T.Later]              beta=   -0.99  p=0.0523
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=  -31.98  p=3.91e-159
+  C4-P1 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=   57.19  p=1.03e-155
+    C(section)[T.Later]              beta=   -0.99  p=0.0733
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=  -31.09  p=2.88e-119
+  C1-P2 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=   11.26  p=0.356
+    C(section)[T.Later]              beta=   -0.99  p=0.00355
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=   -4.36  p=1.09e-22
+  C2-P2 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=   12.05  p=1.31e-20
+    C(section)[T.Later]              beta=   -0.99  p=0.0406
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=   -7.54  p=7.01e-16
+  C3-P2 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=   13.34  p=2.9e-32
+    C(section)[T.Later]              beta=   -0.99  p=0.0316
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=  -17.68  p=1.02e-77
+  C4-P2 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=   37.09  p=2.01e-92
+    C(section)[T.Later]              beta=   -0.99  p=0.0526
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=  -23.53  p=1.36e-92
+
+[2] MARKER RATES per 100 words vs SB  (Mann-Whitney; SB ref oh/okay/uh-huh = 0.57/0.16/1.03)
+  C1-P0:  oh 0.07 vs 0.66 (p=5.6e-13)  okay 0.06 vs 0.22 (p=2.5e-08)  uh-huh 0.00 vs 1.03 (p=1.3e-19)
+  C1-P1:  oh 0.17 vs 0.66 (p=1.3e-08)  okay 0.03 vs 0.22 (p=4.7e-10)  uh-huh 0.00 vs 1.03 (p=1.3e-19)
+  C1-P2: SKIPPED (few-shot excerpt -> circular for lexical markers)
+  C2-P0:  oh 0.08 vs 0.66 (p=7.3e-13)  okay 0.02 vs 0.22 (p=7.8e-11)  uh-huh 0.00 vs 1.03 (p=1.3e-19)
+  C2-P1:  oh 0.11 vs 0.66 (p=1.7e-11)  okay 0.02 vs 0.22 (p=5.4e-12)  uh-huh 0.00 vs 1.03 (p=1.3e-19)
+  C2-P2: SKIPPED (few-shot excerpt -> circular for lexical markers)
+  C3-P0:  oh 0.03 vs 0.66 (p=3.6e-15)  okay 0.01 vs 0.22 (p=5.9e-13)  uh-huh 0.00 vs 1.03 (p=1.3e-19)
+  C3-P1:  oh 0.06 vs 0.66 (p=9.3e-14)  okay 0.02 vs 0.22 (p=4.9e-12)  uh-huh 0.00 vs 1.03 (p=1.3e-19)
+  C3-P2: SKIPPED (few-shot excerpt -> circular for lexical markers)
+  C4-P0:  oh 0.11 vs 0.66 (p=2.3e-11)  okay 0.03 vs 0.22 (p=1.1e-10)  uh-huh 0.00 vs 1.03 (p=1.3e-19)
+  C4-P1:  oh 0.09 vs 0.66 (p=3.6e-12)  okay 0.03 vs 0.22 (p=3.3e-10)  uh-huh 0.00 vs 1.03 (p=2.1e-19)
+  C4-P2: SKIPPED (few-shot excerpt -> circular for lexical markers)
+
+[3] ALIGNMENT (cosine_semanticL)
+  P0: SB=0.489  C1=0.523  C2=0.777  C3=0.783  C4=0.811
+  P1: SB=0.489  C1=0.577  C2=0.648  C3=0.742  C4=0.796
+  P2: SB=0.489  C1=0.495  C2=0.632  C3=0.618  C4=0.736
+
+[4] INDEPENDENCE GRADIENT  C1->C2->C3->C4  (words/turn, per prompt level)
+    rho<0: w/turn falls along the gradient; dist = abs(mean - SB mean)
+  P0: SB=14.4 | C1=15.9(dist 1.5)  C2=125.6(dist 111.1)  C3=69.7(dist 55.3)  C4=86.5(dist 72.1)
+        Spearman rho=+0.48 p=4.22e-13  Kruskal p=9.59e-27  closest to SB: C1
+  P1: SB=14.4 | C1=16.8(dist 2.4)  C2=23.6(dist 9.1)  C3=41.3(dist 26.8)  C4=56.9(dist 42.5)
+        Spearman rho=+0.87 p=1.91e-63  Kruskal p=5.87e-33  closest to SB: C1
+  P2: SB=14.4 | C1=24.1(dist 9.6)  C2=22.6(dist 8.2)  C3=18.8(dist 4.4)  C4=41.7(dist 27.2)
+        Spearman rho=+0.70 p=3.87e-31  Kruskal p=1.72e-27  closest to SB: C3
+
+[figures] words_per_turn.png is in figures/.
+
+Note: each condition uses whatever convs are present. Markers for P2 are omitted as circular.

@@ -12,6 +12,7 @@
 
 [**Explore the conversations**](https://diyarh26.github.io/llm-spoken-conversation/) ·
 [Results report](results/RESULTS_REPORT.md) ·
+[Olmo/Qwen workshop results](results/workshop-olmo-qwen/README.md) ·
 [Methods](docs/methods.md) ·
 [Data card](docs/data.md) ·
 [Poster (PDF)](poster/poster.pdf)
@@ -197,12 +198,22 @@ The full protocol, including every declared caveat, is in **[docs/methods.md](do
 
 ## Quickstart
 
-**Workshop extension:** [Sham's run guide](docs/SHAM_INSTRUCTIONS.md) and
+**Workshop results** · [Six-page paper draft](results/workshop-paper/paper.pdf) ·
+[Evidence and reproducibility guide](results/workshop-paper/README.md) ·
+[All 54 instruct conditions](results/workshop-paper/conditions.csv)
+
+The extension covers 2,400 main calls, 300 exploratory P3 calls, 100 OLMo Base calls
+and 100 A5 calls. C1 has the lowest dialogue-act divergence for every batch and prompt.
+Architecture explains more variation for Vicuna and Qwen, prompting for OLMo and Gemma.
+The original 600-call study below is the historical baseline.
+
+[Sham's run guide](docs/SHAM_INSTRUCTIONS.md) and
 [Aleen's run guide](docs/ALEEN_INSTRUCTIONS.md) cover the new models, GitHub, RunPod,
-preflight checks and development pilots. **C3/A3 and C4/A4 runs are open.** The
+preflight checks and development pilots. The
 [shared agent run guide](docs/AGENT_RUNS.md) covers the matched P0–P2 comparison and
-the separate P3 listener test. A5 will explore agents that choose when to speak and can
-listen while the other speaks. The original 600 released calls remain under `data/generated/`.
+the separate P3 listener test. The [A5 production comparison](results/workshop-a5/production/README.md)
+tests an explicit listener option across 50 paired topics. The original 600 released calls
+remain under `data/generated/`.
 
 New runs accept `--model`, `--precision`, `--revision` and `--seed`; C4 accepts two
 model names and revisions. Each condition saves a run manifest and refuses mixed-model

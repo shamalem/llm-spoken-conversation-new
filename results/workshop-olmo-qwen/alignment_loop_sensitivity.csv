@@ -1,0 +1,2 @@
+condition,conv_id,original_pairs,trimmed_pairs,original_mean_cosine,trimmed_mean_cosine
+C4-P2,4048,28,26,0.7895513400673985,0.7982936752126537

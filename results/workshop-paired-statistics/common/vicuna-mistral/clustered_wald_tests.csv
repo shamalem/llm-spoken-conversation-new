@@ -1,0 +1,10 @@
+specification,term,chi2,df,p_value
+plain,Intercept,459.70857272212567,1,5.563023801679072e-102
+plain,"C(architecture, Sum)",154.52170978977645,3,2.787761724111506e-33
+plain,"C(prompt, Sum)",29.806889252244556,2,3.3691181205974317e-07
+plain,"C(architecture, Sum):C(prompt, Sum)",18.88174993731567,6,0.0043680705935377605
+length_controlled,Intercept,50.94402536836969,1,9.503785414509262e-13
+length_controlled,"C(architecture, Sum)",104.42109522700011,3,1.7405334195417616e-22
+length_controlled,"C(prompt, Sum)",26.335791953163803,2,1.910976907852937e-06
+length_controlled,"C(architecture, Sum):C(prompt, Sum)",20.332689305253805,6,0.0024158716347503217
+length_controlled,log_units,1.4302565091172155,1,0.23172258062779247

@@ -1,0 +1,19 @@
+C2-P0 lexical alignment vs Switchboard with the Powell optimizer
+
+                                   Mixed Linear Model Regression Results
+============================================================================================================
+Model:                               MixedLM                  Dependent Variable:                  lexical
+No. Observations:                    996                      Method:                              REML
+No. Groups:                          100                      Scale:                               0.0049
+Min. group size:                     6                        Log-Likelihood:                      1179.4615
+Max. group size:                     10                       Converged:                           Yes
+Mean group size:                     10.0
+------------------------------------------------------------------------------------------------------------
+                                                                  Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+------------------------------------------------------------------------------------------------------------
+Intercept                                                          0.036    0.006  6.413 0.000  0.025  0.047
+C(condition, Treatment(reference='C2-P0'))[T.SB]                   0.010    0.008  1.316 0.188 -0.005  0.026
+section[T.Later]                                                   0.019    0.006  3.022 0.003  0.007  0.031
+C(condition, Treatment(reference='C2-P0'))[T.SB]:section[T.Later] -0.026    0.009 -2.926 0.003 -0.043 -0.009
+Group Var                                                          0.001    0.002
+============================================================================================================

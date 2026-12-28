@@ -121,6 +121,13 @@ def main() -> None:
         lines.append(f"  {h:26} -> {t:26} {n}")
     out = pathlib.Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
+    categories = sorted(set(human.values()) | set(tagger.values()))
+    counts = Counter((label, tagger[i]) for i, label in human.items())
+    with (out / "confusion.csv").open("w", newline="", encoding="utf8") as f:
+        writer = csv.writer(f)
+        writer.writerow(["human_label", *categories])
+        for label in categories:
+            writer.writerow([label, *(counts[label, t] for t in categories)])
     (out / "tagger_handcheck.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 

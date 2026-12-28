@@ -1,0 +1,5 @@
+model,architecture,turns,token_hits,multi,line_label,speaker_label,colon_dense,repetition,flagged,retained,calls_with_hits,calls_with_flags,turn_cap,mean_words
+Base,C2,1787,4,2,0,0,0,3,3,1784,1,1,40,15.08723383057129
+Base,C3,1841,0,0,0,0,1,2,3,1838,0,2,42,13.747711653742506
+Instruct,C2,1954,5,3,0,0,0,1,1,1953,1,1,48,23.553642857142854
+Instruct,C3,1197,0,0,0,0,0,0,0,1197,0,0,13,41.269885456334784

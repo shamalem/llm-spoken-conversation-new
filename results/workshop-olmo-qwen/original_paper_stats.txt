@@ -1,0 +1,294 @@
+
+--- P0 ---
+
+=== Turn length: mean_words_per_turn ~ Model (SB = reference) ===
+                             OLS Regression Results
+===============================================================================
+Dep. Variable:     mean_words_per_turn   R-squared:                       0.570
+Model:                             OLS   Adj. R-squared:                  0.563
+Method:                  Least Squares   F-statistic:                     81.22
+Date:                 Tue, 15 Dec 2026   Prob (F-statistic):           8.69e-44
+Time:                         18:57:01   Log-Likelihood:                -1252.6
+No. Observations:                  250   AIC:                             2515.
+Df Residuals:                      245   BIC:                             2533.
+Df Model:                            4
+Covariance Type:             nonrobust
+=================================================================================================================
+                                                    coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------
+Intercept                                        18.2293      5.184      3.516      0.001       8.018      28.441
+C(condition, Treatment(reference='SB'))[T.C1]    -2.2811      7.332     -0.311      0.756     -16.723      12.161
+C(condition, Treatment(reference='SB'))[T.C2]   107.3438      7.332     14.641      0.000      92.902     121.785
+C(condition, Treatment(reference='SB'))[T.C3]    51.4776      7.332      7.021      0.000      37.036      65.919
+C(condition, Treatment(reference='SB'))[T.C4]    68.3066      7.332      9.316      0.000      53.865      82.748
+==============================================================================
+Omnibus:                       86.423   Durbin-Watson:                   1.766
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              499.026
+Skew:                           1.241   Prob(JB):                    4.34e-109
+Kurtosis:                       9.461   Cond. No.                         5.83
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Omnibus F(4, 245) = 81.22, p = 8.69e-44
+
+=== Coordination marker: okay ~ Model (SB = reference) ===
+                            OLS Regression Results
+==============================================================================
+Dep. Variable:                   okay   R-squared:                       0.159
+Model:                            OLS   Adj. R-squared:                  0.146
+Method:                 Least Squares   F-statistic:                     11.60
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.21e-08
+Time:                        18:57:01   Log-Likelihood:                 117.19
+No. Observations:                 250   AIC:                            -224.4
+Df Residuals:                     245   BIC:                            -206.8
+Df Model:                           4
+Covariance Type:            nonrobust
+=================================================================================================================
+                                                    coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------
+Intercept                                         0.1907      0.022      8.818      0.000       0.148       0.233
+C(condition, Treatment(reference='SB'))[T.C1]    -0.1329      0.031     -4.345      0.000      -0.193      -0.073
+C(condition, Treatment(reference='SB'))[T.C2]    -0.1681      0.031     -5.496      0.000      -0.228      -0.108
+C(condition, Treatment(reference='SB'))[T.C3]    -0.1761      0.031     -5.757      0.000      -0.236      -0.116
+C(condition, Treatment(reference='SB'))[T.C4]    -0.1652      0.031     -5.401      0.000      -0.225      -0.105
+==============================================================================
+Omnibus:                      329.296   Durbin-Watson:                   1.412
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            28514.863
+Skew:                           5.857   Prob(JB):                         0.00
+Kurtosis:                      53.992   Cond. No.                         5.83
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+F(4, 245) = 11.60, p = 1.21e-08   (paper's okay: F=45.97, uh-huh: F=317.93, oh: F=244.09)
+
+=== Coordination marker: uh_huh ~ Model (SB = reference) ===
+                            OLS Regression Results
+==============================================================================
+Dep. Variable:                 uh_huh   R-squared:                       0.594
+Model:                            OLS   Adj. R-squared:                  0.587
+Method:                 Least Squares   F-statistic:                     89.63
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           8.08e-47
+Time:                        18:57:01   Log-Likelihood:                -46.042
+No. Observations:                 250   AIC:                             102.1
+Df Residuals:                     245   BIC:                             119.7
+Df Model:                           4
+Covariance Type:            nonrobust
+=================================================================================================================
+                                                    coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------
+Intercept                                         0.8797      0.042     21.169      0.000       0.798       0.962
+C(condition, Treatment(reference='SB'))[T.C1]    -0.8797      0.059    -14.969      0.000      -0.995      -0.764
+C(condition, Treatment(reference='SB'))[T.C2]    -0.8797      0.059    -14.969      0.000      -0.995      -0.764
+C(condition, Treatment(reference='SB'))[T.C3]    -0.8797      0.059    -14.969      0.000      -0.995      -0.764
+C(condition, Treatment(reference='SB'))[T.C4]    -0.8797      0.059    -14.969      0.000      -0.995      -0.764
+==============================================================================
+Omnibus:                       91.608   Durbin-Watson:                   2.091
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              726.274
+Skew:                           1.216   Prob(JB):                    1.96e-158
+Kurtosis:                      10.988   Cond. No.                         5.83
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+F(4, 245) = 89.63, p = 8.08e-47   (paper's okay: F=45.97, uh-huh: F=317.93, oh: F=244.09)
+
+=== Coordination marker: oh ~ Model (SB = reference) ===
+                            OLS Regression Results
+==============================================================================
+Dep. Variable:                     oh   R-squared:                       0.294
+Model:                            OLS   Adj. R-squared:                  0.283
+Method:                 Least Squares   F-statistic:                     25.51
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.11e-17
+Time:                        18:57:01   Log-Likelihood:                 53.405
+No. Observations:                 250   AIC:                            -96.81
+Df Residuals:                     245   BIC:                            -79.20
+Df Model:                           4
+Covariance Type:            nonrobust
+=================================================================================================================
+                                                    coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------
+Intercept                                         0.3830      0.028     13.717      0.000       0.328       0.438
+C(condition, Treatment(reference='SB'))[T.C1]    -0.3106      0.039     -7.868      0.000      -0.388      -0.233
+C(condition, Treatment(reference='SB'))[T.C2]    -0.3059      0.039     -7.748      0.000      -0.384      -0.228
+C(condition, Treatment(reference='SB'))[T.C3]    -0.3494      0.039     -8.849      0.000      -0.427      -0.272
+C(condition, Treatment(reference='SB'))[T.C4]    -0.2700      0.039     -6.837      0.000      -0.348      -0.192
+==============================================================================
+Omnibus:                      194.122   Durbin-Watson:                   2.113
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             3068.872
+Skew:                           2.951   Prob(JB):                         0.00
+Kurtosis:                      19.118   Cond. No.                         5.83
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+F(4, 245) = 25.51, p = 1.11e-17   (paper's okay: F=45.97, uh-huh: F=317.93, oh: F=244.09)
+
+--- P1 ---
+
+=== Turn length: mean_words_per_turn ~ Model (SB = reference) ===
+                             OLS Regression Results
+===============================================================================
+Dep. Variable:     mean_words_per_turn   R-squared:                       0.692
+Model:                             OLS   Adj. R-squared:                  0.687
+Method:                  Least Squares   F-statistic:                     137.9
+Date:                 Tue, 15 Dec 2026   Prob (F-statistic):           1.65e-61
+Time:                         18:57:02   Log-Likelihood:                -938.22
+No. Observations:                  250   AIC:                             1886.
+Df Residuals:                      245   BIC:                             1904.
+Df Model:                            4
+Covariance Type:             nonrobust
+=================================================================================================================
+                                                    coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------
+Intercept                                        18.2293      1.474     12.366      0.000      15.326      21.133
+C(condition, Treatment(reference='SB'))[T.C1]    -1.4255      2.085     -0.684      0.495      -5.532       2.681
+C(condition, Treatment(reference='SB'))[T.C2]     5.3244      2.085      2.554      0.011       1.218       9.431
+C(condition, Treatment(reference='SB'))[T.C3]    23.0406      2.085     11.052      0.000      18.934      27.147
+C(condition, Treatment(reference='SB'))[T.C4]    38.7182      2.085     18.573      0.000      34.612      42.824
+==============================================================================
+Omnibus:                      102.985   Durbin-Watson:                   1.941
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              468.038
+Skew:                           1.634   Prob(JB):                    2.33e-102
+Kurtosis:                       8.852   Cond. No.                         5.83
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Omnibus F(4, 245) = 137.85, p = 1.65e-61
+
+=== Coordination marker: okay ~ Model (SB = reference) ===
+                            OLS Regression Results
+==============================================================================
+Dep. Variable:                   okay   R-squared:                       0.175
+Model:                            OLS   Adj. R-squared:                  0.162
+Method:                 Least Squares   F-statistic:                     13.03
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.23e-09
+Time:                        18:57:02   Log-Likelihood:                 129.28
+No. Observations:                 250   AIC:                            -248.6
+Df Residuals:                     245   BIC:                            -230.9
+Df Model:                           4
+Covariance Type:            nonrobust
+=================================================================================================================
+                                                    coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------
+Intercept                                         0.1907      0.021      9.255      0.000       0.150       0.231
+C(condition, Treatment(reference='SB'))[T.C1]    -0.1583      0.029     -5.429      0.000      -0.216      -0.101
+C(condition, Treatment(reference='SB'))[T.C2]    -0.1722      0.029     -5.908      0.000      -0.230      -0.115
+C(condition, Treatment(reference='SB'))[T.C3]    -0.1722      0.029     -5.907      0.000      -0.230      -0.115
+C(condition, Treatment(reference='SB'))[T.C4]    -0.1603      0.029     -5.499      0.000      -0.218      -0.103
+==============================================================================
+Omnibus:                      348.883   Durbin-Watson:                   1.446
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            40458.004
+Skew:                           6.374   Prob(JB):                         0.00
+Kurtosis:                      64.004   Cond. No.                         5.83
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+F(4, 245) = 13.03, p = 1.23e-09   (paper's okay: F=45.97, uh-huh: F=317.93, oh: F=244.09)
+
+=== Coordination marker: uh_huh ~ Model (SB = reference) ===
+                            OLS Regression Results
+==============================================================================
+Dep. Variable:                 uh_huh   R-squared:                       0.594
+Model:                            OLS   Adj. R-squared:                  0.587
+Method:                 Least Squares   F-statistic:                     89.44
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           9.42e-47
+Time:                        18:57:02   Log-Likelihood:                -46.132
+No. Observations:                 250   AIC:                             102.3
+Df Residuals:                     245   BIC:                             119.9
+Df Model:                           4
+Covariance Type:            nonrobust
+=================================================================================================================
+                                                    coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------
+Intercept                                         0.8797      0.042     21.161      0.000       0.798       0.962
+C(condition, Treatment(reference='SB'))[T.C1]    -0.8797      0.059    -14.963      0.000      -0.996      -0.764
+C(condition, Treatment(reference='SB'))[T.C2]    -0.8797      0.059    -14.963      0.000      -0.996      -0.764
+C(condition, Treatment(reference='SB'))[T.C3]    -0.8797      0.059    -14.963      0.000      -0.996      -0.764
+C(condition, Treatment(reference='SB'))[T.C4]    -0.8772      0.059    -14.921      0.000      -0.993      -0.761
+==============================================================================
+Omnibus:                       91.497   Durbin-Watson:                   2.091
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              723.570
+Skew:                           1.215   Prob(JB):                    7.56e-158
+Kurtosis:                      10.972   Cond. No.                         5.83
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+F(4, 245) = 89.44, p = 9.42e-47   (paper's okay: F=45.97, uh-huh: F=317.93, oh: F=244.09)
+
+=== Coordination marker: oh ~ Model (SB = reference) ===
+                            OLS Regression Results
+==============================================================================
+Dep. Variable:                     oh   R-squared:                       0.255
+Model:                            OLS   Adj. R-squared:                  0.242
+Method:                 Least Squares   F-statistic:                     20.92
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           7.54e-15
+Time:                        18:57:02   Log-Likelihood:                 50.640
+No. Observations:                 250   AIC:                            -91.28
+Df Residuals:                     245   BIC:                            -73.67
+Df Model:                           4
+Covariance Type:            nonrobust
+=================================================================================================================
+                                                    coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------
+Intercept                                         0.3830      0.028     13.566      0.000       0.327       0.439
+C(condition, Treatment(reference='SB'))[T.C1]    -0.2173      0.040     -5.442      0.000      -0.296      -0.139
+C(condition, Treatment(reference='SB'))[T.C2]    -0.2713      0.040     -6.795      0.000      -0.350      -0.193
+C(condition, Treatment(reference='SB'))[T.C3]    -0.3215      0.040     -8.053      0.000      -0.400      -0.243
+C(condition, Treatment(reference='SB'))[T.C4]    -0.2931      0.040     -7.342      0.000      -0.372      -0.214
+==============================================================================
+Omnibus:                      175.602   Durbin-Watson:                   2.102
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             2394.677
+Skew:                           2.606   Prob(JB):                         0.00
+Kurtosis:                      17.238   Cond. No.                         5.83
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+F(4, 245) = 20.92, p = 7.54e-15   (paper's okay: F=45.97, uh-huh: F=317.93, oh: F=244.09)
+
+--- P2 ---
+
+=== Turn length: mean_words_per_turn ~ Model (SB = reference) ===
+                             OLS Regression Results
+===============================================================================
+Dep. Variable:     mean_words_per_turn   R-squared:                       0.042
+Model:                             OLS   Adj. R-squared:                  0.027
+Method:                  Least Squares   F-statistic:                     2.703
+Date:                 Tue, 15 Dec 2026   Prob (F-statistic):             0.0312
+Time:                         18:57:03   Log-Likelihood:                -1282.2
+No. Observations:                  250   AIC:                             2574.
+Df Residuals:                      245   BIC:                             2592.
+Df Model:                            4
+Covariance Type:             nonrobust
+=================================================================================================================
+                                                    coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------
+Intercept                                        18.2293      5.835      3.124      0.002       6.736      29.722
+C(condition, Treatment(reference='SB'))[T.C1]     5.8387      8.252      0.708      0.480     -10.415      22.092
+C(condition, Treatment(reference='SB'))[T.C2]     4.3640      8.252      0.529      0.597     -11.890      20.618
+C(condition, Treatment(reference='SB'))[T.C3]     0.5921      8.252      0.072      0.943     -15.662      16.846
+C(condition, Treatment(reference='SB'))[T.C4]    23.4268      8.252      2.839      0.005       7.173      39.680
+==============================================================================
+Omnibus:                      539.036   Durbin-Watson:                   2.020
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):           477139.106
+Skew:                          14.161   Prob(JB):                         0.00
+Kurtosis:                     215.140   Cond. No.                         5.83
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Omnibus F(4, 245) = 2.70, p = 0.0312

@@ -65,7 +65,7 @@ Repository = "https://github.com/diyarh26/llm-spoken-conversation"
 "Original study" = "https://doi.org/10.1111/cogs.70106"
 
 [tool.setuptools]
-packages = ["analysis", "generation", "prompts", "maptask"]
+packages = ["analysis", "generation", "generation.a5", "prompts", "maptask"]
 
 [tool.setuptools.package-data]
 generation = ["*.json"]
